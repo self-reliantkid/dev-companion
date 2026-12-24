@@ -6,12 +6,14 @@
 [![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?logo=streamlit&logoColor=white)](https://streamlit.io)
 [![Code style: Google](https://img.shields.io/badge/code%20style-google-blue.svg)](https://google.github.io/styleguide/pyguide.html)
 
-**AI-powered documentation and test generation tool built with IBM Bob**
+Paste in code or a GitHub repo, and dev-companion writes the documentation, tests, code review or README for it.
 
-dev-companion is an intelligent development assistant that automatically generates comprehensive documentation, unit tests, code reviews, and README files for your codebase. Built with IBM watsonx.ai and IBM Bob IDE, it streamlines the documentation workflow and helps maintain code quality across Python, JavaScript, TypeScript, Java, Go, Rust, and 15+ other languages.
+> Built for the IBM Bob Hackathon, May 2026. The hosted demo is no longer active, but you can run it locally with your own watsonx.ai credentials.
 
-![dev-companion Demo](https://via.placeholder.com/800x400/1e1e1e/ffffff?text=dev-companion+Demo)
-<!-- Replace with actual screenshot after deployment -->
+![dev-companion home screen](assets/demo.png)
+
+**Sample output:** [documentation](docs/task_service.md) · [code review](docs/review_report.md)
+
 
 ---
 
